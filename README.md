@@ -1,73 +1,59 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## PROJECT 3: Weather Application
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Weather Application
 
-## React Compiler
+A real-time weather application that fetches live meteorological data from external REST APIs and dynamically renders location-based forecasts with robust error handling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Real-time weather data fetching via REST API
+- Location-based weather forecasts
+- Asynchronous data handling with React hooks
+- Loading states and null response handling
+- Error boundary for failed API requests
+- Fully responsive design across devices
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Frontend:** React, TypeScript, Tailwind CSS
+- **API:** OpenWeatherMap (or specify your weather API)
+- **Build Tool:** Vite
+- **Deployment:** Vercel
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Live Demo
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**[View Live Application →](https://weatherapp-jl.vercel.app/)**
+
+## 📸 Screenshots
+
+![Desktop View](https://i.imgur.com/HX2lAOB.png)
+![Desktop View](https://i.imgur.com/TFUb19D.png)
+![Desktop View](https://i.imgur.com/2Bxdmhf.png)
+
+
+## 🔧 Setup & Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/TammyCodes29/Weatherapp.git
+
+# Navigate to project directory
+cd Weatherapp
+
+# Install dependencies
+npm install
+
+# Create a .env file and add your weather API key
+# VITE_WEATHER_API_KEY=your_api_key_here
+
+# Run development server
+npm run dev
 ```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Key Learning Outcomes
+- Managed complex async workflows with useState and useEffect
+- Debugged edge cases in asynchronous rendering
+- Implemented robust error handling for API failures
+- Built predictable UI behavior with TypeScript
